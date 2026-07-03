@@ -1,0 +1,20 @@
+# Agent state directories
+.claude/
+.nini/
+.pipi/
+.pepe/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated artifacts (kept in git, but large binaries optional)
+# *.pdf
+# *.pptx
+# *.xlsx
